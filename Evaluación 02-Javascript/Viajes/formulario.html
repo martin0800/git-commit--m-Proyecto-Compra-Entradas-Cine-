@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Reserva de Viajes</title>
+    <link rel="stylesheet" href="css/formulario.css">
+</head>
+
+<body>
+    <main class="contenedor">
+        <section class="card">
+            <h1>Reserva de Viajes</h1>
+            <p class="descripcion">Complete el siguiente formulario.</p>
+            <hr>
+            <div class="usuario"><strong>Bienvenido(a): </strong><span id="nombreUsuario">Nombre del usuario</span>
+            </div>
+            <hr>
+            <form id="formulario">
+                <div class="grupo">
+                    <label for="nombre">Nombre del pasajero</label>
+                    <input type="text" id="nombre" placeholder="Ingrese su nombre">
+                </div>
+                <div class="grupo">
+                    <label for="destino">Destino</label>
+                    <input type="text" id="destino" placeholder="Ingrese el destino">
+                </div>
+                <div class="grupo">
+                    <label for="fecha">Fecha de viaje</label>
+                    <input type="date" id="fecha">
+                </div>
+                <div class="grupo">
+                    <label for="pasajeros">Cantidad de pasajeros</label>
+                    <input type="number" id="pasajeros" min="1" max="10">
+                </div>
+                <div class="grupo">
+                    <label for="hospedaje">Tipo de hospedaje</label>
+                    <select id="hospedaje">
+                        <option value="">Seleccione...</option>
+                        <option>Hotel</option>
+                        <option>Hostal</option>
+                        <option>Cabaña</option>
+                    </select>
+                </div>
+                <div id="errores"></div>
+                <button type="submit">Guardar</button>
+            </form>
+        </section>
+    </main>
+    <script src="js/formulario.js"></script>
+</body>
+
+</html>
