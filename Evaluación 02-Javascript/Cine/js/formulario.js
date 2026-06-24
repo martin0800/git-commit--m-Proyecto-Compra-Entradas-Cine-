@@ -15,7 +15,7 @@ document.getElementById("formulario").addEventListener("submit", function(e){
     let pelicula = document.getElementById("pelicula").value.trim();
     let cantidad = Number(document.getElementById("cantidad").value);
     let sala = document.getElementById("sala").value.trim();
-    let pago = Sdocument.getElementById("pago").value.trim();
+    let pago = document.getElementById("pago").value.trim();
 
     // Validaciones
     if(nombre === ""){
